@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Health Policy - HGAL Academy</title>
+    
+    <!-- Google Fonts: Merriweather for the main text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (via CDN for single file portability) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* Custom Design Tokens */
+        :root {
+            --bg-dark: #121212; /* Deep Charcoal/Black */
+            --bg-gradient: linear-gradient(180deg, #121212 0%, #1a1a1a 100%);
+            --text-primary: #e5e7eb; /* Soft White */
+            --text-accent: #60a5fa; /* Soft Blue for emphasis */
+            --gold-accent: #fbbf24; /* Gold for VIP/Important */
+        }
+
+        body {
+            background: var(--bg-dark);
+            background-image: var(--bg-gradient);
+            color: var(--text-primary);
+            font-family: 'Merriweather', serif;
+            font-size: 26px; /* Requested size */
+            line-height: 1.8;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Scroll Progress Bar */
+        #progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 50;
+        }
+
+        #progress-bar {
+            height: 100%;
+            background: #3b82f6;
+            width: 0%;
+            transition: width 0.1s ease;
+            box-shadow: 0 0 10px #3b82f6;
+        }
+
+        /* Animation Classes */
+        .reveal-text {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1); /* Smooth pop effect */
+        }
+
+        .reveal-text.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Utilities */
+        .highlight {
+            color: var(--text-accent);
+            font-weight: 700;
+        }
+
+        .emoji-spacer {
+            margin-right: 8px;
+        }
+
+        /* Button Pulse Animation */
+        @keyframes pulse-gold {
+            0% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(251, 191, 36, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0); }
+        }
+
+        .vip-btn {
+            background-color: #fbbf24;
+            color: #000;
+            font-weight: bold;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            animation: pulse-gold 2s infinite;
+            transition: transform 0.2s;
+        }
+
+        .vip-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            body {
+                font-size: 22px; /* Slightly smaller for mobile readability */
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <!-- Scroll Progress Bar -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="max-w-3xl mx-auto px-6 pt-10">
+
+        <!-- Logo Section -->
+        <div class="flex justify-center mb-12 reveal-text">
+            <img src="https://i.imgur.com/eP0BFrd.png" alt="HGAL Academy Logo" class="w-full max-w-[350px] object-contain drop-shadow-2xl">
+        </div>
+
+        <!-- Lecture Content -->
+        
+        <div class="space-y-10">
+            
+            <p class="reveal-text">
+                👋 Welcome to this lecture! Right now, we shall dive into a very important topic regarding how a country takes care of its people. Specifically, we are going to look at the <strong>National Health Policy</strong>.
+            </p>
+
+            <p class="reveal-text">
+                Imagine you are playing a team sport. ⚽ Without a playbook or a coach telling you the strategy, everyone would just run around confused, right? A <strong>policy</strong> is exactly like that playbook.
+            </p>
+
+            <p class="reveal-text">
+                So, let's start with a definition. A <span class="highlight">National Health Policy</span> is simply an expression of <strong>goals</strong> for improving the health situation of a country. 📜 It decides what is most important (priorities) and gives us the main direction for achieving those goals.
+            </p>
+
+            <p class="reveal-text">
+                Okay, let’s now move on to the <strong>Goal of the Health Policy</strong>. 🎯
+            </p>
+
+            <p class="reveal-text">
+                The main aim here is to build a complete, comprehensive health care system. This system is based on something called <span class="highlight">Primary Health Care</span>. It is designed to be promotive, protective, preventive, restorative, and rehabilitative for <strong>every single citizen</strong>. 🏥
+            </p>
+
+            <p class="reveal-text">
+                Basically, the government wants to use the available resources (money and equipment) to ensure that every individual and community can live a productive, happy, and socially well life. 🌟
+            </p>
+
+            <p class="reveal-text">
+                Now that we understand the goal, let’s talk about the <strong>Reasons for Health Policy Review</strong>. Why did they need to check it and change it? 🤔
+            </p>
+
+            <p class="reveal-text">
+                Let's travel back in time a bit. 🕰️ During the second half of the 1980s, Nigeria actually recorded considerable success! The health system was doing well. The Primary Health Care system was strong, and this helped improve health indicators.
+            </p>
+
+            <p class="reveal-text">
+                For example, routine <strong>immunization coverage</strong> increased! 💉 This led to a reduction in the number of babies and young children dying (infant and child mortality rates). That was great news! 🎉
+            </p>
+
+            <p class="reveal-text">
+                But... unfortunately, this success was not sustained. 😔 By 1993, things started going downward. The health development trend dropped.
+            </p>
+
+            <p class="reveal-text">
+                Let’s now dive into the <strong>National Health System</strong> performance to see how bad it got.
+            </p>
+
+            <p class="reveal-text">
+                This is a shocking statistic: When the World Health Organization (WHO) ranked health systems in the year 2000, Nigeria was ranked <span class="highlight">187th out of 191</span> member states. 📉 That is very close to the bottom.
+            </p>
+
+            <p class="reveal-text">
+                Next, we’ll look at the <strong>Health Status</strong> of the country. 🩺
+            </p>
+
+            <p class="reveal-text">
+                Most of the disease burden in Nigeria comes from <strong>preventable diseases</strong>. These are sicknesses we know how to stop! 🦠 And a major cause of these problems is poverty.
+            </p>
+
+            <p class="reveal-text">
+                Our maternal mortality rate (mothers dying during childbirth) and other indicators, like the under-5 mortality rate, were actually <strong>worse</strong> than the average for Sub-Saharan Africa. 🌍
+            </p>
+
+            <p class="reveal-text">
+                At this point, it’s important to consider the <strong>Health policy, Legislation, and health reform agents</strong>. What was missing? 🤷‍♂️
+            </p>
+
+            <p class="reveal-text">
+                There was limited capacity to plan or formulate programmes. Even when plans were made, implementation and monitoring were weak.
+            </p>
+
+            <p class="reveal-text">
+                Also, there was <strong>no Act</strong> (no law) describing the national health system or defining exactly what each level of government (Federal, State, Local) was supposed to do. It was unorganized. 🏛️
+            </p>
+
+            <p class="reveal-text">
+                Now, let's look at <strong>Health service delivery and quality of care</strong>. 🚑
+            </p>
+
+            <p class="reveal-text">
+                1. Disease programmes like HIV/AIDS, TB, and Malaria, and even reproductive health, were implemented within a <span class="highlight">weak system</span>. Because the foundation was weak, these programmes made very little impact. 📉
+            </p>
+
+            <p class="reveal-text">
+                2. Immunization coverage was low. 💉
+            </p>
+
+            <p class="reveal-text">
+                3. Maternal (mother) and infant (baby) mortality rates were higher. 💔
+            </p>
+
+            <p class="reveal-text">
+                4. Primary health care facilities—which should be the first place people go—only served about 5-10% of the patient load. Most people weren't using them. 🏥
+            </p>
+
+            <p class="reveal-text">
+                5. Our secondary and tertiary health care facilities (the big hospitals) had outdated equipment. 🖥️❌
+            </p>
+
+            <p class="reveal-text">
+                6. The <strong>Referral system</strong> (moving a patient from a small clinic to a big hospital) was either non-functional or ineffective. 🚑💨
+            </p>
+
+            <p class="reveal-text">
+                Let's move on to another big issue: <strong>Drugs</strong>. 💊
+            </p>
+
+            <p class="reveal-text">
+                7. The "Out of stock syndrome" re-emerged. This means when you went to the hospital to get medicine, they would tell you, "Sorry, we don't have it." 🚫
+            </p>
+
+            <p class="reveal-text">
+                Also, <strong>Public-Private Partnership</strong> (the government working with private companies) was either not in existence or very inefficient. 🤝❌
+            </p>
+
+            <p class="reveal-text">
+                Next, let's talk about <strong>Management</strong>. 👔
+            </p>
+
+            <p class="reveal-text">
+                The management of the nation's limited health resources was ineffective and inefficient. Sadly, there was a culture of <strong>corruption</strong> and people promoting their own self-interest instead of the public good. 💰😞
+            </p>
+
+            <p class="reveal-text">
+                8. Even the <strong>International Community</strong> faced issues. There was poor coordination of donors and other development partners. It was messy.
+            </p>
+
+            <p class="reveal-text">
+                Okay, enough of the bad news! Let's now look at <strong>The Reviewed Policy</strong>. How did they try to fix this? 🛠️
+            </p>
+
+            <p class="reveal-text">
+                In the reviewed policy, <strong>Primary Health Care (PHC)</strong> remains the basic philosophy and strategy. PHC is the key to attaining "Health for All" people in this country. 🔑
+            </p>
+
+            <p class="reveal-text">
+                PHC focuses mainly on <span class="highlight">health promotion and prevention</span>. It de-emphasizes just "curative treatment" (waiting until someone is sick to treat them). Instead, well-defined health promotion strategies can shape and coordinate efforts to improve the health of the masses. In other words, PHC is <strong>health promotion driven</strong>. 💪
+            </p>
+
+            <p class="reveal-text">
+                Let’s explore the <strong>KEY POLICY THRUST</strong>. 🚀
+            </p>
+
+            <p class="reveal-text">
+                The main feature of the reviewed policy is to <strong>strengthen the national health system</strong>. Why? So that it can provide effective, efficient, quality, accessible, and affordable health services.
+            </p>
+
+            <p class="reveal-text">
+                The ultimate goal is to improve the health status of Nigerians by achieving the <strong>Millennium Development Goals (MDGs)</strong> related to health. 🌏
+            </p>
+
+            <p class="reveal-text">
+                Speaking of goals, let’s look at the specific <strong>TARGETS</strong>. 🎯
+            </p>
+
+            <p class="reveal-text">
+                The main health policy targets are the same as the health targets of the Millennium Development Goals. Here is what they aimed to do:
+            </p>
+
+            <p class="reveal-text">
+                👶 Reduce the <strong>under-5 mortality rate</strong> by two-thirds between 1990 and 2015.
+            </p>
+
+            <p class="reveal-text">
+                🤰 Reduce the <strong>maternal mortality rate</strong> by three-quarters between 1990 and 2015.
+            </p>
+
+            <p class="reveal-text">
+                🦠 To have halted by 2015 and begun to reverse the spread of <strong>HIV/AIDS</strong>.
+            </p>
+
+            <p class="reveal-text">
+                🦟 To have halted by 2015 and begun to reverse the incidence of <strong>malaria</strong> and other major diseases.
+            </p>
+
+            <p class="reveal-text">
+                Next, we’ll look at the <strong>National Health Information System</strong>. 💻
+            </p>
+
+            <p class="reveal-text">
+                You cannot fix what you don't measure. The availability of accurate, timely, reliable, and relevant information is the most fundamental step towards informed public health action. We need good data! 📊
+            </p>
+
+            <p class="reveal-text">
+                At this point, it’s important to mention <strong>Fostering Partnership for Health Development</strong>. 🤝
+            </p>
+
+            <p class="reveal-text">
+                The Federal and State Ministries of Health, along with Local Government Health Authorities, must take appropriate measures to build necessary partnerships. Everyone needs to work together.
+            </p>
+
+            <p class="reveal-text">
+                Finally, let's touch on <strong>National Health Research and National Health Acts</strong>. 🔬
+            </p>
+
+            <p class="reveal-text">
+                Mechanisms shall be devised to promote and support coordinated research activities in high-priority areas. We need science to help us solve these problems! 🧪
+            </p>
+
+            <p class="reveal-text">
+                And that brings us to the end of our exploration of the National Health Policy!
+            </p>
+
+            <!-- VIP Notice Section - Continuous flow -->
+            <div class="reveal-text mt-12 pb-20 text-center">
+                <p class="mb-4 text-gray-300">
+                    Join our VIP if you're yet to, for more study materials and other bonuses (worth #115,000). 🎁
+                </p>
+                <p class="mb-6 font-bold text-gray-200">
+                    For more details click below
+                    <br>
+                    👇
+                </p>
+                
+                <a href="https://tinyurl.com/2dbtvx2b" target="_blank" class="vip-btn">
+                    click Here
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // 1. Scroll Progress Bar Logic
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        };
+
+        // 2. Intersection Observer for Text Reveal Animation
+        document.addEventListener("DOMContentLoaded", function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        // Optional: Stop observing once revealed to keep it visible
+                        observer.unobserve(entry.target); 
+                    }
+                });
+            }, observerOptions);
+
+            const elements = document.querySelectorAll('.reveal-text');
+            elements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+  </html>
